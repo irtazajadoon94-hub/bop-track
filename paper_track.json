@@ -1,12 +1,12 @@
 {
- "n_settled": 743,
+ "n_settled": 744,
  "wins": 388,
- "losses": 355,
- "win_rate": 0.5222,
- "total_pnl_usd": 1998.1,
- "bankroll_usd": 2998.1,
- "brier": 0.1464,
- "avg_pnl_usd": 2.6892,
+ "losses": 356,
+ "win_rate": 0.5215,
+ "total_pnl_usd": 1978.1,
+ "bankroll_usd": 2978.1,
+ "brier": 0.1463,
+ "avg_pnl_usd": 2.6587,
  "daily_pnl_usd": {
   "2026-12-10": -81.4,
   "2026-12-09": 34.55,
@@ -26,11 +26,11 @@
   "2026-12-24": 67.55,
   "2026-12-25": -40.78,
   "2026-12-26": 99.56,
-  "2026-12-27": 95.64
+  "2026-12-27": 75.64
  },
  "dsr": {
   "status": "need >=30 periods, have 19"
  },
  "note": "paper only; startup cycles may share one event (see D13)",
- "updated": "2026-12-27T15:10:09+00:00"
+ "updated": "2026-12-27T16:10:20+00:00"
 }
